@@ -6,6 +6,7 @@
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
 [Conexión con Firebase][firebase]
+[Alojar un juego en un servidor externo][alojamiento]
 ## Crear un juego
 [Insertar recursos en el juego][recursos]  
 [Crear el mapa del juego][mapa]  
@@ -32,3 +33,4 @@
 [jugador]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-el-personaje-jugador
 [enemigos]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-enemigos-del-juego
 [items]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-objetos-del-juego
+[alojamiento]: https://github.com/El-AMPA/MMOTFG/wiki/Alojamiento-de-MMOTFG

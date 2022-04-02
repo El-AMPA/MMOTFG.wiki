@@ -5,7 +5,7 @@
 [Cómo ejecutar MMOTFG][ejecucion]  
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
-[Conexión con Firebase][firebase]
+[Conexión con Firebase][firebase]  
 [Alojar un juego en un servidor externo][alojamiento]
 ## Crear un juego
 [Insertar recursos en el juego][recursos]  

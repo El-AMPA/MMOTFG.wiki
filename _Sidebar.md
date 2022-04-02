@@ -1,5 +1,3 @@
-# MMOTFG - DOCUMENTACIÓN
-
 ## El motor
 
 ## Conexión con servicios externos

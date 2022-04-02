@@ -1,0 +1,1 @@
+Inclusión de los recursos del juego

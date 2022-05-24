@@ -1,4 +1,4 @@
-# Descargar MMOTFG
+## Descargar MMOTFG
 
 Todos los archivos necesarios para empezar a crear juegos con MMOTFG se pueden descargar de [la página de releases](https://github.com/El-AMPA/MMOTFG/releases) del repositorio.
 

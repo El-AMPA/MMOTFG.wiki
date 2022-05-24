@@ -10,7 +10,8 @@ Una vez hecho esto, Firebase nos pedirá un nombre para el proyecto. Elegimos el
 
 ## Crear una base de datos Cloud Firestore
 
-Una vez creado el proyecto, se mostrará una pantalla con varias opciones. En la barra que aparece en el lateral izquierdo, haremos clic en 'Firestore Database'.
+Una vez creado el proyecto, se mostrará una pantalla con varias opciones. En la barra que aparece en el lateral izquierdo, haremos clic en 'Firestore Database'.  
+
 <img src="https://user-images.githubusercontent.com/47722275/170113210-3b3a3483-bf22-411f-a0b5-701f8d9db343.png" alt="drawing" width="300"/>  
 
 Una vez en la pestaña de Firestore Database, aparecerá un botón en el que pone 'Crear base de datos'. Haremos clic en él.  

@@ -1,8 +1,6 @@
-## El motor
+## Primeros pasos
 [Información general][general]  
 [Descarga e instalación][instalacion]  
-[Sistema de archivos][organizacion]  
-[Cómo ejecutar MMOTFG][ejecucion]  
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
 [Conexión con Firebase][firebase]  
@@ -17,6 +15,9 @@
 [Funcionalidades básicas][basico]  
 [Batalla][batalla]  
 [Funcionalidad multijugador][multi]
+## Modificando la funcionalidad de MMOTFG
+[Sistema de archivos][organizacion]  
+[Cómo ejecutar MMOTFG][ejecucion]  
 
 
 [general]: https://github.com/El-AMPA/MMOTFG/wiki/%C2%BFQu%C3%A9-es-MMOTFG%3F

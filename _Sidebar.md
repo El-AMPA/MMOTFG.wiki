@@ -3,21 +3,23 @@
 [Descarga e instalación][instalacion]  
 ## Crear un juego
 [Recursos del juego y archivos necesarios][recursos]  
+[Qué son los eventos][eventos]  
 [Crear el mapa del juego][mapa]  
 [Crear el jugador][jugador]  
 [Crear enemigos][enemigos]  
 [Crear objetos][items]  
 ## Jugar a un juego
 [Funcionalidades básicas][basico]  
-[Batalla][batalla]  
-[Funcionalidad multijugador][multi]
+[Navegar por el mapa][navegar]  
+[Luchar contra enemigos][batalla]  
+[Jugar con más gente][multi]
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
 [Conexión con Firebase][firebase]  
 [Alojar un juego en un servidor externo][alojamiento]
 ## Modificando la funcionalidad de MMOTFG
 [Sistema de archivos][organizacion]  
-[Cómo ejecutar MMOTFG][ejecucion]  
+[Compilar y ejecutar MMOTFG][ejecucion]  
 
 
 [general]: https://github.com/El-AMPA/MMOTFG/wiki/%C2%BFQu%C3%A9-es-MMOTFG%3F
@@ -35,3 +37,5 @@
 [enemigos]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-enemigos-del-juego
 [items]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-objetos-del-juego
 [alojamiento]: https://github.com/El-AMPA/MMOTFG/wiki/Alojamiento-de-MMOTFG
+[eventos]: https://github.com/El-AMPA/MMOTFG/wiki/Eventos
+[navegar]: https://github.com/El-AMPA/MMOTFG/wiki/Navegar-por-el-mapa-del-juego

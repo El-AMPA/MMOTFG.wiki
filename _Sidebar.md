@@ -1,10 +1,6 @@
 ## Primeros pasos
 [Información general][general]  
 [Descarga e instalación][instalacion]  
-## Conexión con servicios externos
-[Conexión con Telegram][telegram]  
-[Conexión con Firebase][firebase]  
-[Alojar un juego en un servidor externo][alojamiento]
 ## Crear un juego
 [Recursos del juego y archivos necesarios][recursos]  
 [Crear el mapa del juego][mapa]  
@@ -15,6 +11,10 @@
 [Funcionalidades básicas][basico]  
 [Batalla][batalla]  
 [Funcionalidad multijugador][multi]
+## Conexión con servicios externos
+[Conexión con Telegram][telegram]  
+[Conexión con Firebase][firebase]  
+[Alojar un juego en un servidor externo][alojamiento]
 ## Modificando la funcionalidad de MMOTFG
 [Sistema de archivos][organizacion]  
 [Cómo ejecutar MMOTFG][ejecucion]  

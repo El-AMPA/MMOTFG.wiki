@@ -50,8 +50,8 @@ junto a la imagen.
 {
   "EventType" : "eSendImageCollection",
   "ImagesNames" : [
-  "SampleImage1.jpg",
-  "SampleImage2.jpg"
+    "SampleImage1.jpg",
+    "SampleImage2.jpg"
   ]
 }
 ```
@@ -125,21 +125,21 @@ jugador aprenderá.
 -ChangeStat
 ```javascript
 {
-" EventType " : " eChangeStat " ,
-" StatChanges " : [
-{
-" StatToChange " : "ATK" ,
-"Add" : 0 ,
-" M u l t i p l e " : 1 . 0 ,
-"ChangeMax" : t r u e ,
-" A f f e c t s S e l f " : t r u e
-}
-] ,
-" StatToDepend " : "HP" ,
-" T h r e s h o l d " : 1 ,
-" Message " : " Sample t e x t " ,
-" A c t i v a t i o n s " : −1
-}
+    "EventType": "eChangeStat",
+    "StatChanges": [
+      {
+        "StatToChange": "ATK",
+        "Add": 0,
+        "Multiple": 1.0,
+        "ChangeMax": true,
+        "AffectsSelf": true
+      }
+    ],
+    "StatToDepend": "HP",
+    "Threshold": 1,
+    "Message": "Sample text",
+    "Activations": -1
+  }
 ```
 * **“StatChanges”**: Campo opcional que guarda la lista de los cambios
 de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:

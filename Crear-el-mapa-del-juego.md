@@ -35,7 +35,7 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
 nombres de nodos.
 * **“NodeConnections”**: Lista que indica los otros nodos a los que se
 puede acceder desde el mismo. Cada elemento de esta lista debe ser
-descrito por una cadena de text. Este nombre indica la dirección que
+descrito por una cadena de texto. Este nombre indica la dirección que
 hay que tomar desde el nodo original para llegar al apuntado por la
 dirección.
     * **“ConnectingNode”**: Indica el nombre del nodo accesible desde

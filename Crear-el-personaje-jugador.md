@@ -2,22 +2,22 @@ El jugador se define en el archivo "player.json". Se define por los siguientes c
 
 ```javascript
 { 
-    "Attacks": [ "AttackName1", "AttackName2" ],
-    "OnHit": [
-      {
-        "EventType": ...
-      }
-    ],
-    "OnTurnEnd": [
-      {
-        "EventType": ...
-      }
-    ],
-    "OnKill": [
-      {
-        "EventType": ...
-      }
-    ]
+  "Attacks": [ "AttackName1", "AttackName2" ],
+  "OnHit": [
+    {
+      "EventType": ...
+    }
+  ],
+  "OnTurnEnd": [
+    {
+      "EventType": ...
+    }
+  ],
+  "OnKill": [
+    {
+      "EventType": ...
+    }
+  ]
   "MaxAttacks": 4,
   "LevelUpRoadmap": {
     "MinLevel": 1,

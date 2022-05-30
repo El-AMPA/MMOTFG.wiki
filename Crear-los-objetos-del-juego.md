@@ -5,16 +5,16 @@ Los objetos se definen en la clase "items.json". Existen dos tipos de objetos, c
   "ItemType": "ConsumableItem",
   "Name": "ItemName",
   "MaxStackQuantity": 1,
-  "Key_Words" [
+  "Key_Words" : [
       "Action1" : [
           {
-          "EventType": ...
+          "EventType" : ...
           ...
           }
       ],
-      "Action2: [
+      "Action2" : [
           {
-          "EventType": ...
+          "EventType" : ...
           ...
           }
       ]
@@ -36,8 +36,8 @@ Al ser objetos, los equipables requieren los campos “Name” y “MaxStackQuan
 
 ```javascript
 {
-  "ItemType": "EquipableItem",
-  "Name": "ItemName",
+  "ItemType" : "EquipableItem",
+  "Name" : "ItemName",
   "MaxStackQuantity": 1,
   "GearSlot" : "WEAPON",
   "StatModifiers" : {

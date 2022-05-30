@@ -22,23 +22,28 @@ por defecto es 1.
 A continuación se enumerarán todos los eventos y su forma de añadirlos.
 La funcionalidad de cada uno de ellos se detalla en la sección 4.2.
 - SendText:
+```javascript
 {
 " EventType " : " eSendText " ,
 " D e s c r i p t i o n " : " SampleText "
 }
+```
 “Description”: Campo obligatorio que indica el texto que se va a
 enviar.
 -SendImage:
+```javascript
 {
 " EventType " : " eSendImage " ,
 "ImageName" : " SampleImage . j p g " ,
 " D e s c r i p t i o n " : " SampleText "
 }
+```
 “ImageName”: Campo obligatorio que indica el nombre del archivo
 de la imagen a enviar
 “Description”: Campo opcional que contiene el texto que se envía
 junto a la imagen.
 -SendImageCollection:
+```javascript
 {
 " EventType " : " e S e n d I m a g e C o l l e c t i o n " ,
 " ImagesNames " : [
@@ -46,35 +51,42 @@ junto a la imagen.
 " SampleImage2 . j p g "
 ]
 }
+```
 “ImagesNames”: Campo obligatorio que guarda una lista de los nom-
 bres de los archivos de imágenes que se van a enviar.
 -SetFlag:
-A.1. Eventos 123
+```javascript
 {
 " EventType " : " e S e t F l a g " ,
 "Name" : "FlagName " ,
 " SetAs " : " True "
 }
+```
 “Name”: Campo obligatorio que indica el nombre de la variable de
 progreso a establecer.
 “SetAs”: Campo obligatorio que indica el valor booleano a asignar a
 la variable de progeso.
 -StartBattle:
+```javascript
 {
 " EventType " : " e S t a r t B a t t l e " ,
 "Enemy" : "EnemyName"
 }
+```
 Enemy: Campo obligatorio que indica el nombre del enemigo contra
 el que pelearán los jugadores.
 También se puede definir el evento de la siguiente manera:
+```javascript
 {
 " EventType " : " e S t a r t B a t t l e " ,
 " Enemies " : [ " EnemyName1 " , "EnemyName2 ]
 }
+```
 Donde en vez de utilizar el campo “Enemy”, se utiliza “Enemies”, que admi-
 te una lista de nombres de enemigos para crear una batalla con múltiples
 enemigos.
 -GiveItem:
+```javascript
 {
 " EventType " : " eGiveItem "
 " ItemLots " : [
@@ -83,25 +95,28 @@ enemigos.
 " ChanceToObtain " : 1 . 0
 ]
 }
-“ItemLots”: Campo obligatorio que guarda una lista de objetos que
+```
+* **“ItemLots”**: Campo obligatorio que guarda una lista de objetos que
 se otorgarán al jugador. Cada objeto se define por:
-A.1. Eventos 124
-• “Item”: Campo obligatorio que indica el nombre del objeto a
+* **“Item”**: Campo obligatorio que indica el nombre del objeto a
 añadir.
-• “Quantity”: Campo opcional que indica la cantidad de objetos
+* **“Quantity”**: Campo opcional que indica la cantidad de objetos
 de dicho objeto que se otorgarán al usuario. Su valor por defecto
 es 1.
 • “ChanceToObtain”: Campo opcional que indica la probabilidad
 de obtener dicho objeto. Espera valores numéricos en el rango [0,
 1]. Su valor por defecto es 1.
 -LearnAttack:
+```javascript
 {
 " EventType " : " eLearnAttack " ,
 " Attack " : "AttackName"
 }
+```
 Attack: Campo obligatorio que indica el nombre del ataque que el
 jugador aprenderá.
 -ChangeStat
+```javascript
 {
 " EventType " : " eChangeStat " ,
 " StatChanges " : [
@@ -118,6 +133,7 @@ jugador aprenderá.
 " Message " : " Sample t e x t " ,
 " A c t i v a t i o n s " : −1
 }
+```
 “StatChanges”: Campo opcional que guarda la lista de los cambios
 de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:
 • “StatToChange”: Campo obligatorio con la estadística que se

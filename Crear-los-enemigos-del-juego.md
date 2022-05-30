@@ -37,8 +37,7 @@ un combate contra el enemigo.
 * **“DroppedItem”**: Campo opcional que indica el objeto que el enemigo
 dará al jugador al ser derrotado.
 * **“DroppedItemAmount”**: Campo opcional que indica la cantidad de
-veces que se dará el objeto anterior al jugador. Su valor por defecto es
-1.
+veces que se dará el objeto anterior al jugador. Su valor por defecto es 1.
 * **“ExperienceGiven”**: Campo opcional que indica la cantidad de pun-
 tos de experiencia que el enemigo dará al jugador al ser derrotado. Su
 valor por defecto es 1

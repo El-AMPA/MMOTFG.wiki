@@ -22,7 +22,7 @@ objeto se ejecute. Sus valores posibles están en el rango [0...1]. Su valor
 por defecto es 1.
 A continuación se enumerarán todos los eventos y su forma de añadirlos.
 
-- SendText:
+-SendText:
 ```javascript
 {
   "EventType" : "eSendText",

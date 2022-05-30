@@ -11,7 +11,7 @@ Los eventos son funcionalidades encapsuladas del juego que se pueden lanzar desd
 * **“EventType”**: Campo obligatorio que indica el tipo de evento que
 se describe. (eSendText, eSendImage...) Todos ellos se describirán a
 continuación.
-* **“TriggerCondition”**: Campo opcional que indica las variables de progreso necesarias para el lanzamiento del evento.
+* **“TriggerCondition”**: Campo opcional que indica las variables de progreso necesarias para el lanzamiento del evento. También permite poner operadores lógicos como "!" (NOT), "AND" y "OR".
 * **“Chance”**: Campo opcional que indica la probabilidad de que dicho
 objeto se ejecute. Sus valores posibles están en el rango [0...1]. Su valor
 por defecto es 1.

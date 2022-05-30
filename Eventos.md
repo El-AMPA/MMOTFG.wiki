@@ -1,6 +1,4 @@
-Los eventos se incluyen en triggers que contienen varios elementos de los
-juegos: nodos, enemigos, objetos, etc. Cada tipo de evento tiene sus campos
-específicos, pero todos tienen en común tres campos:
+Los eventos son funcionalidades encapsuladas del juego que se pueden lanzar desde determinados puntos llamados triggers que contienen varios elementos de los juegos: nodos, enemigos, objetos, etc. Cada tipo de evento tiene sus campos específicos, pero todos tienen en común tres campos:
 
 ```javascript
 {
@@ -22,7 +20,7 @@ objeto se ejecute. Sus valores posibles están en el rango [0...1]. Su valor
 por defecto es 1.
 A continuación se enumerarán todos los eventos y su forma de añadirlos.
 
--SendText:
+-SendText: Sirve para mandar texto.
 ```javascript
 {
   "EventType" : "eSendText",
@@ -32,7 +30,7 @@ A continuación se enumerarán todos los eventos y su forma de añadirlos.
 * **“Description”**: Campo obligatorio que indica el texto que se va a
 enviar.
 
--SendImage:
+-SendImage: Sirve para mandar una imagen.
 ```javascript
 {
   "EventType" : "eSendImage",
@@ -45,7 +43,7 @@ de la imagen a enviar
 * **“Description”**: Campo opcional que contiene el texto que se envía
 junto a la imagen.
 
--SendImageCollection:
+-SendImageCollection: Sirve para mandar colecciones de varias imágenes.
 ```javascript
 {
   "EventType" : "eSendImageCollection",
@@ -58,7 +56,7 @@ junto a la imagen.
 * **“ImagesNames”**: Campo obligatorio que guarda una lista de los nom-
 bres de los archivos de imágenes que se van a enviar.
 
--SetFlag:
+-SetFlag: Sirve para cambiar una variable de progreso.
 ```javascript
 {
   "EventType" : "eSetFlag",
@@ -71,7 +69,7 @@ progreso a establecer.
 * **“SetAs”**: Campo obligatorio que indica el valor booleano a asignar a
 la variable de progeso.
 
--StartBattle:
+-StartBattle: Sirve para empezar una batalla con uno o más enemigos
 ```javascript
 {
   "EventType" : "eStartBattle",
@@ -90,7 +88,7 @@ También se puede definir el evento de la siguiente manera:
 Donde en vez de utilizar el campo “Enemy”, se utiliza “Enemies”, que admi-
 te una lista de nombres de enemigos para crear una batalla con múltiples
 enemigos.
--GiveItem:
+-GiveItem: Sirve para que el jugador reciba uno o más objetos con cierta probabilidad.
 ```javascript
 {
   "EventType" : "eGiveItem"
@@ -112,7 +110,7 @@ es 1.
 de obtener dicho objeto. Espera valores numéricos en el rango [0,
 1]. Su valor por defecto es 1.
 
--LearnAttack:
+-LearnAttack: Sirve para que el jugador aprenda un ataque.
 ```javascript
 {
   "EventType" : "eLearnAttack",
@@ -122,7 +120,7 @@ de obtener dicho objeto. Espera valores numéricos en el rango [0,
 * **"Attack"**: Campo obligatorio que indica el nombre del ataque que el
 jugador aprenderá.
 
--ChangeStat
+-ChangeStat: Sirve para cambiar las estadísticas de algún combatiente.
 ```javascript
 {
   "EventType": "eChangeStat",

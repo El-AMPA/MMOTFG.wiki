@@ -36,11 +36,11 @@ hay que tomar desde el nodo original para llegar al apuntado por la
 dirección.
     * **“ConnectingNode”**: Indica el nombre del nodo accesible desde
 la dirección descrita.
-    * **“OnArriveEvent”**: Campo opcional que contiene los eventos del
+* **“OnArriveEvent”**: Campo opcional que contiene los eventos del
 trigger que se ejecuta cuando el usuario llega al nodo.
-    * **“OnExitEvent”**: Campo opcional que contiene los eventos del
+* **“OnExitEvent”**: Campo opcional que contiene los eventos del
 trigger que se ejecuta cuando el usuario sale del nodo.
-    * **“OnInspectEvent”**: Campo opcional que contiene los eventos
+* **“OnInspectEvent”**: Campo opcional que contiene los eventos
 del trigger que se ejecuta cuando el usuario inspecciona el nodo.
 
 Como algunas direcciones pueden ser muy comunes en algunos juegos (por ejemplo las direcciones cardinales), el framework permite definir sinónimos para ellas en el archivo "directionSynonyms.json". Este archivo es una lista de sinónimos, donde cada uno se define de la siguiente manera:

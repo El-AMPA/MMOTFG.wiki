@@ -143,7 +143,7 @@ jugador aprenderá.
 ```
 * **“StatChanges”**: Campo opcional que guarda la lista de los cambios
 de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:
-* **“StatToChange”**: Campo obligatorio con la estadística que se
+    * **“StatToChange”**: Campo obligatorio con la estadística que se
 va a cambiar.
     * **“Add”**: Campo opcional con el factor aditivo a aplicar. Su valor
 por defecto es 0.

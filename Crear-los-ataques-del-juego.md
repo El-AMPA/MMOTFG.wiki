@@ -1,17 +1,17 @@
 ```javascript
 {
-    "Name": "AttackName",
-    "Power": 0.0,
-    "MpCost": 0,
-    "StatToScale": "ATK",
-    "FixedDamage": 0,
-    "AffectsSelf": false,
-    "OnHit": [
-      {
-        "EventType": ...
-      }
-    ]
-  }
+  "Name": "AttackName",
+  "Power": 0.0,
+  "MpCost": 0,
+  "StatToScale": "ATK",
+  "FixedDamage": 0,
+  "AffectsSelf": false,
+  "OnHit": [
+    {
+      "EventType": ...
+    }
+  ]
+}
 ```
 
 * **“Name”**: Campo obligatorio que guarda el nombre por el que se identifica el ataque. Debe ser único entre los nombres de los ataques.

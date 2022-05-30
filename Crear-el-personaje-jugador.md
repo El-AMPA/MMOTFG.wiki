@@ -1,4 +1,4 @@
-El jugador se define en el archivo "player.json". Sus define por los siguientes campos:
+El jugador se define en el archivo "player.json". Se define por los siguientes campos:
 
 ```javascript
 { 

@@ -5,7 +5,7 @@ Los enemigos se definen en el archivo "enemies.json". Todos los combatientes (ju
 * **SPE**: Indica la velocidad. Determina el orden de los turnos durante el combate.
 * **MP**: Indica los puntos de maná. Al usar un ataque, se restará su coste de maná al combatiente.
 
-Se definen por los siguientes campos:
+Los enemigos se definen por los siguientes campos:
 
 ```javascript
 { 

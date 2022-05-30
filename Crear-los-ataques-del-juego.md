@@ -1,3 +1,5 @@
+Los ataques se definen en el archivo "attacks.json". 
+
 ```javascript
 {
   "Name": "AttackName",

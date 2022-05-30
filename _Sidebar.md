@@ -5,9 +5,10 @@
 [Recursos del juego y archivos necesarios][recursos]  
 [Qué son los eventos][eventos]  
 [Crear el mapa del juego][mapa]  
+[Crear objetos][items] 
+[Crear ataques][ataques]
+[Crear enemigos][enemigos]   
 [Crear el jugador][jugador]  
-[Crear enemigos][enemigos]  
-[Crear objetos][items]  
 ## Jugar a un juego
 [Funcionalidades básicas][basico]  
 [Navegar por el mapa][navegar]  

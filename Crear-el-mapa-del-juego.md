@@ -2,21 +2,21 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
 
 ```javascript
 [
-    {
-      "Name": "Room1",
-      "NodeConnections": [
-          "Dir1" : {
-            "ConnectingNode" : "Room2"
-          }
+  {
+    "Name": "Room1",
+    "NodeConnections": [
+        "Dir1": {
+          "ConnectingNode" : "Room2"
+        }
       ]
     },
-    "OnArriveEvent" : [
+    "OnArriveEvent": [
       {
-        "EventType" :
+        "EventType":
         ...
       }
     ],
-    "OnExitEvent" : [
+    "OnExitEvent": [
       "EventType":
       ...
     ],

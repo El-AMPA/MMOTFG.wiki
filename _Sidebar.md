@@ -37,6 +37,7 @@
 [jugador]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-el-personaje-jugador
 [enemigos]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-enemigos-del-juego
 [items]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-objetos-del-juego
+[ataques]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-ataques-del-juego
 [alojamiento]: https://github.com/El-AMPA/MMOTFG/wiki/Alojamiento-de-MMOTFG
 [eventos]: https://github.com/El-AMPA/MMOTFG/wiki/Eventos
 [navegar]: https://github.com/El-AMPA/MMOTFG/wiki/Navegar-por-el-mapa-del-juego

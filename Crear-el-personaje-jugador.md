@@ -22,9 +22,9 @@ El jugador se define en el archivo "player.json". Sus define por los siguientes 
     ]
   }
 }
-´´´
+```
 
-* ``**MaxAttacks**'': Campo opcional que indica el número máximo de ataques que puede tener el jugador. Su valor por defecto es 4.
+* **"MaxAttacks"**: Campo opcional que indica el número máximo de ataques que puede tener el jugador. Su valor por defecto es 4.
 *   ``**LevelUpRoadmap**'': Campo obligatorio que contiene la información del sistema de experiencia. Sus campos son:
 *     ``**MinLevel**'': Campo opcional con el nivel al que empieza el jugador. El valor por defecto es 1.
 *     ``**MaxLevel**'': Campo opcional con el nivel máximo al que puede llegar el jugador. El valor por defecto es 100.

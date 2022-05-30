@@ -36,22 +36,22 @@ Al ser objetos, los equipables requieren los campos “Name” y “MaxStackQuan
 
 ```javascript
 {
-  "ItemType" : "EquipableItem",
-  "Name" : "ItemName",
+  "ItemType": "EquipableItem",
+  "Name": "ItemName",
   "MaxStackQuantity": 1,
-  "GearSlot" : "WEAPON",
-  "StatModifiers" : {
-    "ATK" : 1
+  "GearSlot": "WEAPON",
+  "StatModifiers": {
+    "ATK": 1
   },
-  "OnEquipEvents" : [
+  "OnEquipEvents": [
     {
-      "EventType" : ...
+      "EventType": ...
       ...
     }
   ],
-  "OnUnequipEvents" : [
+  "OnUnequipEvents": [
     {
-      "EventType" : ...
+      "EventType": ...
     }
   ]
 }

@@ -1,4 +1,9 @@
-Los enemigos se definen en el archivo "enemies.json". Se definen por los siguientes campos:
+Los enemigos se definen en el archivo "enemies.json". Al igual que el jugador, tienen 4 estadísticas, que son las siguientes:
+
+* ****
+* ****
+
+Se definen por los siguientes campos:
 
 ```javascript
 { 

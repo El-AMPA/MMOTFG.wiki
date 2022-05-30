@@ -1,7 +1,9 @@
-Los enemigos se definen en el archivo "enemies.json". Al igual que el jugador, tienen 4 estadísticas, que son las siguientes:
+Los enemigos se definen en el archivo "enemies.json". Todos los combatientes (jugador y enemigos) tienen 4 estadísticas, que son las siguientes:
 
-* ****
-* ****
+* **HP**: Indica los puntos de vida. Al llegar a 0, el combatiente muere.
+* **ATK**: Indica el ataque. El daño de la mayoría de ataques depende de ék.
+* **SPE**: Indica la velocidad. Determina el orden de los turnos durante el combate.
+* **MP**: Indica los puntos de maná. Al usar un ataque, se restará su coste de maná al combatiente.
 
 Se definen por los siguientes campos:
 

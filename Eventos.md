@@ -11,10 +11,7 @@ Los eventos son funcionalidades encapsuladas del juego que se pueden lanzar desd
 * **“EventType”**: Campo obligatorio que indica el tipo de evento que
 se describe. (eSendText, eSendImage...) Todos ellos se describirán a
 continuación.
-* **“TriggerCondition”**: Campo opcional que indica las variables de pro-
-greso necesarias para el lanzamiento del evento. Para más detalles de
-cómo escribir estas variables de progreso y formar condiciones comple-
-jas, visitar la sección 4.4.2.
+* **“TriggerCondition”**: Campo opcional que indica las variables de progreso necesarias para el lanzamiento del evento.
 * **“Chance”**: Campo opcional que indica la probabilidad de que dicho
 objeto se ejecute. Sus valores posibles están en el rango [0...1]. Su valor
 por defecto es 1.
@@ -53,8 +50,7 @@ junto a la imagen.
   ]
 }
 ```
-* **“ImagesNames”**: Campo obligatorio que guarda una lista de los nom-
-bres de los archivos de imágenes que se van a enviar.
+* **“ImagesNames”**: Campo obligatorio que guarda una lista de los nombres de los archivos de imágenes que se van a enviar.
 
 -SetFlag: Sirve para cambiar una variable de progreso.
 ```javascript
@@ -85,8 +81,7 @@ También se puede definir el evento de la siguiente manera:
   "Enemies" : [ "EnemyName1", "EnemyName2" ]
 }
 ```
-Donde en vez de utilizar el campo “Enemy”, se utiliza “Enemies”, que admi-
-te una lista de nombres de enemigos para crear una batalla con múltiples
+Donde en vez de utilizar el campo “Enemy”, se utiliza “Enemies”, que admite una lista de nombres de enemigos para crear una batalla con múltiples
 enemigos.
 -GiveItem: Sirve para que el jugador reciba uno o más objetos con cierta probabilidad.
 ```javascript
@@ -140,15 +135,13 @@ jugador aprenderá.
 }
 ```
 * **“StatChanges”**: Campo opcional que guarda la lista de los cambios
-de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:
+de estadísticas a realizar. Cada uno se define por:
     * **“StatToChange”**: Campo obligatorio con la estadística que se
 va a cambiar.
     * **“Add”**: Campo opcional con el factor aditivo a aplicar. Su valor
 por defecto es 0.
-    * **“Multiple”**: Campo opcional con el factor multiplicativo a apli-
-car. Su valor por defecto es 1. Puede ser un valor no entero.
-    * **“ChangeMax”**: Campo opcional que indica si el cambio es limi-
-tante o no. Su valor por defecto es false.
+    * **“Multiple”**: Campo opcional con el factor multiplicativo a aplicar. Su valor por defecto es 1. Puede ser un valor no entero.
+    * **“ChangeMax”**: Campo opcional que indica si el cambio es limitante o no. Su valor por defecto es false.
     * **“AffectsSelf”**: Campo opcional que indica si el cambio se realiza
 sobre el usuario. Su valor por defecto es false.
 * **“StatToDepend”**: Campo opcional que indica la estadística de

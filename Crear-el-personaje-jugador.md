@@ -1,5 +1,6 @@
 El jugador se define en el archivo "player.json". Sus define por los siguientes campos:
 
+```javascript
 { 
   "MaxAttacks": 4,
   "LevelUpRoadmap": {
@@ -21,6 +22,7 @@ El jugador se define en el archivo "player.json". Sus define por los siguientes 
     ]
   }
 }
+´´´
 
 * ``**MaxAttacks**'': Campo opcional que indica el número máximo de ataques que puede tener el jugador. Su valor por defecto es 4.
 *   ``**LevelUpRoadmap**'': Campo obligatorio que contiene la información del sistema de experiencia. Sus campos son:

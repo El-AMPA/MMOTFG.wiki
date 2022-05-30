@@ -38,14 +38,11 @@ un combate contra el enemigo.
 dará al jugador al ser derrotado.
 * **“DroppedItemAmount”**: Campo opcional que indica la cantidad de
 veces que se dará el objeto anterior al jugador. Su valor por defecto es 1.
-* **“ExperienceGiven”**: Campo opcional que indica la cantidad de pun-
-tos de experiencia que el enemigo dará al jugador al ser derrotado. Su
+* **“ExperienceGiven”**: Campo opcional que indica la cantidad de puntos de experiencia que el enemigo dará al jugador al ser derrotado. Su
 valor por defecto es 1
 * **“Attacks”**: Campo opcional con los nombres de los ataques que el
 combatiente puede utilizar.
-* **“OnHit”**: Campo opcional que indica la lista de eventos que se lanza-
-rán cuando el combatiente reciba daño.
+* **“OnHit”**: Campo opcional que indica la lista de eventos que se lanzarán cuando el combatiente reciba daño.
 * **“OnTurnEnd”**: Campo opcional que indica la lista de eventos que se
 lanzarán cuando termine el turno de todos los combatientes.
-* **“OnKill”**: Campo opcional que indica la lista de eventos que se lanza-
-rán cuando el combatiente muera.
+* **“OnKill”**: Campo opcional que indica la lista de eventos que se lanzarán cuando el combatiente muera.

@@ -1,4 +1,4 @@
-Los ataques se definen en el archivo "attacks.json". 
+Los ataques se definen en el archivo "attacks.json". Un ataque se define por los siguientes campos:
 
 ```javascript
 {

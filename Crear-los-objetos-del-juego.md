@@ -62,8 +62,7 @@ En este caso, tiene que ser “EquipableItem”.
 * **“GearSlot”**: Campo obligatorio que indica la ranura de equipamiento
 asignada al objeto. Las ranuras disponibles son Head, Feet, Hands, Wrists, Finger, Trinket, Weapon, Chest, Legs, Waist, Back y Neck.
 * **“StatModifiers”**: Campo opcional que guarda una lista de estadísticas
-a modificar cuando se equipa el objeto. Las estadísticas disponibles se
-describen en 3.6.1. El valor por defecto de cada estadística es 0.
+a modificar cuando se equipa el objeto. El valor por defecto de cada estadística es 0.
 * **“OnEquipEvents”**: Campo opcional que guarda un trigger con una
 lista de eventos a ejecutar cuando se equipe el objeto.
 * **“OnUnequipEvents”**: Campo opcional que guarda un trigger con una

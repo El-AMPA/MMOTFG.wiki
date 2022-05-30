@@ -1,6 +1,7 @@
 Los eventos se incluyen en triggers que contienen varios elementos de los
 juegos: nodos, enemigos, objetos, etc. Cada tipo de evento tiene sus campos
 específicos, pero todos tienen en común tres campos:
+
 ```javascript
 {
   "EventType" : ...
@@ -20,66 +21,70 @@ jas, visitar la sección 4.4.2.
 objeto se ejecute. Sus valores posibles están en el rango [0...1]. Su valor
 por defecto es 1.
 A continuación se enumerarán todos los eventos y su forma de añadirlos.
-La funcionalidad de cada uno de ellos se detalla en la sección 4.2.
+
 - SendText:
 ```javascript
 {
-" EventType " : " eSendText " ,
-" D e s c r i p t i o n " : " SampleText "
+  "EventType" : "eSendText",
+  "Description" : "SampleText"
 }
 ```
-“Description”: Campo obligatorio que indica el texto que se va a
+* **“Description”**: Campo obligatorio que indica el texto que se va a
 enviar.
+
 -SendImage:
 ```javascript
 {
-" EventType " : " eSendImage " ,
-"ImageName" : " SampleImage . j p g " ,
-" D e s c r i p t i o n " : " SampleText "
+  "EventType" : "eSendImage",
+  "ImageName": "SampleImage.jpg",
+  "Description" : "SampleText"
 }
 ```
-“ImageName”: Campo obligatorio que indica el nombre del archivo
+* **“ImageName”**: Campo obligatorio que indica el nombre del archivo
 de la imagen a enviar
-“Description”: Campo opcional que contiene el texto que se envía
+* **“Description”**: Campo opcional que contiene el texto que se envía
 junto a la imagen.
+
 -SendImageCollection:
 ```javascript
 {
-" EventType " : " e S e n d I m a g e C o l l e c t i o n " ,
-" ImagesNames " : [
-" SampleImage1 . j p g " ,
-" SampleImage2 . j p g "
-]
+  "EventType" : "eSendImageCollection",
+  "ImagesNames" : [
+  "SampleImage1.jpg",
+  "SampleImage2.jpg"
+  ]
 }
 ```
-“ImagesNames”: Campo obligatorio que guarda una lista de los nom-
+* **“ImagesNames”**: Campo obligatorio que guarda una lista de los nom-
 bres de los archivos de imágenes que se van a enviar.
+
 -SetFlag:
 ```javascript
 {
-" EventType " : " e S e t F l a g " ,
-"Name" : "FlagName " ,
-" SetAs " : " True "
+  "EventType" : "eSetFlag",
+  "Name": "FlagName",
+  "SetAs" : "True"
 }
 ```
-“Name”: Campo obligatorio que indica el nombre de la variable de
+* **“Name”**: Campo obligatorio que indica el nombre de la variable de
 progreso a establecer.
-“SetAs”: Campo obligatorio que indica el valor booleano a asignar a
+* **“SetAs”**: Campo obligatorio que indica el valor booleano a asignar a
 la variable de progeso.
+
 -StartBattle:
 ```javascript
 {
-" EventType " : " e S t a r t B a t t l e " ,
-"Enemy" : "EnemyName"
+  "EventType" : "eStartBattle",
+  "Enemy" : "EnemyName"
 }
 ```
-Enemy: Campo obligatorio que indica el nombre del enemigo contra
+* **Enemy**: Campo obligatorio que indica el nombre del enemigo contra
 el que pelearán los jugadores.
 También se puede definir el evento de la siguiente manera:
 ```javascript
 {
-" EventType " : " e S t a r t B a t t l e " ,
-" Enemies " : [ " EnemyName1 " , "EnemyName2 ]
+  "EventType" : "eStartBattle",
+  "Enemies" : [ "EnemyName1", "EnemyName2" ]
 }
 ```
 Donde en vez de utilizar el campo “Enemy”, se utiliza “Enemies”, que admi-
@@ -88,12 +93,12 @@ enemigos.
 -GiveItem:
 ```javascript
 {
-" EventType " : " eGiveItem "
-" ItemLots " : [
-" Item " : "ItemName " ,
-" Quantity " : 1 ,
-" ChanceToObtain " : 1 . 0
-]
+  "EventType" : "eGiveItem"
+  "ItemLots" : [
+    "Item" : "ItemName",
+    "Quantity " : 1,
+    "ChanceToObtain " : 1.0
+  ]
 }
 ```
 * **“ItemLots”**: Campo obligatorio que guarda una lista de objetos que
@@ -103,18 +108,20 @@ añadir.
 * **“Quantity”**: Campo opcional que indica la cantidad de objetos
 de dicho objeto que se otorgarán al usuario. Su valor por defecto
 es 1.
-• “ChanceToObtain”: Campo opcional que indica la probabilidad
+* **“ChanceToObtain”**: Campo opcional que indica la probabilidad
 de obtener dicho objeto. Espera valores numéricos en el rango [0,
 1]. Su valor por defecto es 1.
+
 -LearnAttack:
 ```javascript
 {
-" EventType " : " eLearnAttack " ,
-" Attack " : "AttackName"
+  "EventType" : "eLearnAttack",
+  "Attack" : "AttackName"
 }
 ```
-Attack: Campo obligatorio que indica el nombre del ataque que el
+* **"Attack"**: Campo obligatorio que indica el nombre del ataque que el
 jugador aprenderá.
+
 -ChangeStat
 ```javascript
 {
@@ -134,29 +141,28 @@ jugador aprenderá.
 " A c t i v a t i o n s " : −1
 }
 ```
-“StatChanges”: Campo opcional que guarda la lista de los cambios
+* **“StatChanges”**: Campo opcional que guarda la lista de los cambios
 de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:
-• “StatToChange”: Campo obligatorio con la estadística que se
+* **“StatToChange”**: Campo obligatorio con la estadística que se
 va a cambiar.
-• “Add”: Campo opcional con el factor aditivo a aplicar. Su valor
+* **“Add”**: Campo opcional con el factor aditivo a aplicar. Su valor
 por defecto es 0.
-• “Multiple”: Campo opcional con el factor multiplicativo a apli-
+* **“Multiple”**: Campo opcional con el factor multiplicativo a apli-
 car. Su valor por defecto es 1. Puede ser un valor no entero.
-A.2. Map.json 125
-• “ChangeMax”: Campo opcional que indica si el cambio es limi-
+* **“ChangeMax”**: Campo opcional que indica si el cambio es limi-
 tante o no. Su valor por defecto es false.
-• “AffectsSelf ”: Campo opcional que indica si el cambio se realiza
+* **“AffectsSelf”**: Campo opcional que indica si el cambio se realiza
 sobre el usuario. Su valor por defecto es false.
-• “StatToDepend”: Campo opcional que indica la estadística de
+* **“StatToDepend”**: Campo opcional que indica la estadística de
 cuyo valor depende la activación de los cambios. Su valor por
 defecto es HP.
-• “Threshold”: Campo opcional que indica el valor de la estadís-
+* **“Threshold”**: Campo opcional que indica el valor de la estadís-
 tica anterior relativo a su valor máximo (un número en el rango
 [0, 1]) por debajo del cual se activan los cambios. El valor por
 defecto es 1, en cuyo caso los cambios se activarán siempre.
-• “Message”: Campo opcional que indica el mensaje de texto que
+* **“Message”**: Campo opcional que indica el mensaje de texto que
 se enviará si se realizan los cambios.
-• “Activations”: Campo opcional que indica el número de activa-
+* **“Activations”**: Campo opcional que indica el número de activa-
 ciones que el evento tendrá. Al llegar a ese número, no se activará
 más. El valor por defecto es -1, en cuyo caso se activará de manera
 ilimitada.

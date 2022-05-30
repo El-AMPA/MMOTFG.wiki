@@ -103,12 +103,12 @@ enemigos.
 ```
 * **“ItemLots”**: Campo obligatorio que guarda una lista de objetos que
 se otorgarán al jugador. Cada objeto se define por:
-* **“Item”**: Campo obligatorio que indica el nombre del objeto a
+    * **“Item”**: Campo obligatorio que indica el nombre del objeto a
 añadir.
-* **“Quantity”**: Campo opcional que indica la cantidad de objetos
+    * **“Quantity”**: Campo opcional que indica la cantidad de objetos
 de dicho objeto que se otorgarán al usuario. Su valor por defecto
 es 1.
-* **“ChanceToObtain”**: Campo opcional que indica la probabilidad
+    * **“ChanceToObtain”**: Campo opcional que indica la probabilidad
 de obtener dicho objeto. Espera valores numéricos en el rango [0,
 1]. Su valor por defecto es 1.
 
@@ -125,33 +125,33 @@ jugador aprenderá.
 -ChangeStat
 ```javascript
 {
-    "EventType": "eChangeStat",
-    "StatChanges": [
-      {
-        "StatToChange": "ATK",
-        "Add": 0,
-        "Multiple": 1.0,
-        "ChangeMax": true,
-        "AffectsSelf": true
-      }
-    ],
-    "StatToDepend": "HP",
-    "Threshold": 1,
-    "Message": "Sample text",
-    "Activations": -1
-  }
+  "EventType": "eChangeStat",
+  "StatChanges": [
+    {
+      "StatToChange": "ATK",
+      "Add": 0,
+      "Multiple": 1.0,
+      "ChangeMax": true,
+      "AffectsSelf": true
+    }
+  ],
+  "StatToDepend": "HP",
+  "Threshold": 1,
+  "Message": "Sample text",
+  "Activations": -1
+}
 ```
 * **“StatChanges”**: Campo opcional que guarda la lista de los cambios
 de estadísticas a realizar (ver sección 3.6.1). Cada uno se define por:
 * **“StatToChange”**: Campo obligatorio con la estadística que se
 va a cambiar.
-* **“Add”**: Campo opcional con el factor aditivo a aplicar. Su valor
+    * **“Add”**: Campo opcional con el factor aditivo a aplicar. Su valor
 por defecto es 0.
-* **“Multiple”**: Campo opcional con el factor multiplicativo a apli-
+    * **“Multiple”**: Campo opcional con el factor multiplicativo a apli-
 car. Su valor por defecto es 1. Puede ser un valor no entero.
-* **“ChangeMax”**: Campo opcional que indica si el cambio es limi-
+    * **“ChangeMax”**: Campo opcional que indica si el cambio es limi-
 tante o no. Su valor por defecto es false.
-* **“AffectsSelf”**: Campo opcional que indica si el cambio se realiza
+    * **“AffectsSelf”**: Campo opcional que indica si el cambio se realiza
 sobre el usuario. Su valor por defecto es false.
 * **“StatToDepend”**: Campo opcional que indica la estadística de
 cuyo valor depende la activación de los cambios. Su valor por

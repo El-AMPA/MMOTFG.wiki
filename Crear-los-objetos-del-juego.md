@@ -5,19 +5,19 @@ Los objetos se definen en la clase "items.json". Existen dos tipos de objetos, c
   "ItemType": "ConsumableItem",
   "Name": "ItemName",
   "MaxStackQuantity": 1,
-  "Key_Words" : [
-      "Action1" : [
-          {
-          "EventType" : ...
-          ...
-          }
-      ],
-      "Action2" : [
-          {
-          "EventType" : ...
-          ...
-          }
-      ]
+  "Key_Words": [
+    "Action1": [
+      {
+        "EventType": ...
+        ...
+      }
+    ],
+    "Action2": [
+      {
+        "EventType": ...
+        ...
+      }
+    ]
   ]
 }
 ```

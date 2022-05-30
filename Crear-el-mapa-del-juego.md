@@ -5,11 +5,10 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
   {
     "Name": "Room1",
     "NodeConnections": [
-        "Dir1": {
-          "ConnectingNode" : "Room2"
-        }
-      ]
-    },
+      "Dir1": {
+        "ConnectingNode" : "Room2"
+      }
+    ],
     "OnArriveEvent": [
       {
         "EventType":
@@ -24,7 +23,8 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
       "EventType":
       ...
     ]
-  ]
+  }
+]
 ```
 
 * **“Name”**: Indica el nombre del nodo. Este debe ser único entre los

@@ -9,29 +9,29 @@ Se definen por los siguientes campos:
 
 ```javascript
 { 
-    "Name": "EnemyName",
-    "Stats": [ 100, 10, 15, 25 ],
-    "ImageName": "SampleImage.jpg",
-    "Text": "Sample text",
-    "DroppedItem": "ItemName",
-    "DroppedItemAmount": 1,
-    "ExperienceGiven": 1  
-    "Attacks": [ "AttackName1", "AttackName2" ],
-    "OnHit": [
-      {
-        "EventType": ...
-      }
-    ],
-    "OnTurnEnd": [
-      {
-        "EventType": ...
-      }
-    ],
-    "OnKill": [
-      {
-        "EventType": ...
-      }
-    ]
+  "Name": "EnemyName",
+  "Stats": [ 100, 10, 15, 25 ],
+  "ImageName": "SampleImage.jpg",
+  "Text": "Sample text",
+  "DroppedItem": "ItemName",
+  "DroppedItemAmount": 1,
+  "ExperienceGiven": 1  
+  "Attacks": [ "AttackName1", "AttackName2" ],
+  "OnHit": [
+    {
+      "EventType": ...
+    }
+  ],
+  "OnTurnEnd": [
+    {
+      "EventType": ...
+    }
+  ],
+  "OnKill": [
+    {
+      "EventType": ...
+    }
+  ]
 }
 ```
 * **“Name”**: Campo obligatorio que indica el nombre del enemigo. Debe

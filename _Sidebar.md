@@ -33,7 +33,7 @@
 [batalla]: https://github.com/El-AMPA/MMOTFG/wiki/Jugar-a-MMOTFG:-Batallas
 [multi]: https://github.com/El-AMPA/MMOTFG/wiki/Jugar-a-MMOTFG:-Multijugador
 [recursos]: https://github.com/El-AMPA/MMOTFG/wiki/Recursos-del-juego-y-archivos-necesarios
-[mapa]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-un-mapa-de-juego
+[mapa]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-el-mapa-del-juego
 [jugador]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-el-personaje-jugador
 [enemigos]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-enemigos-del-juego
 [items]: https://github.com/El-AMPA/MMOTFG/wiki/Crear-los-objetos-del-juego

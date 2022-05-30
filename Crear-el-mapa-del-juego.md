@@ -4,11 +4,11 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
 [
   {
     "Name": "Room1",
-    "NodeConnections": [
+    "NodeConnections": {
       "Dir1": {
         "ConnectingNode" : "Room2"
       }
-    ],
+    },
     "OnArriveEvent": [
       {
         "EventType":
@@ -16,12 +16,16 @@ El mapa se define en el archivo "map.json". Consiste en una serie de salas conec
       }
     ],
     "OnExitEvent": [
-      "EventType":
-      ...
+      {
+        "EventType":
+        ...
+      }
     ],
     "OnInspectEvent": [
-      "EventType":
-      ...
+      {
+        "EventType":
+        ...
+      }
     ]
   }
 ]

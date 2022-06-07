@@ -9,11 +9,6 @@
 [Crear ataques][ataques]  
 [Crear enemigos][enemigos]   
 [Crear el jugador][jugador]  
-## Jugar a un juego
-[Funcionalidades básicas][basico]  
-[Navegar por el mapa][navegar]  
-[Luchar contra enemigos][batalla]  
-[Jugar con más gente][multi]
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
 [Conexión con Firebase][firebase]  

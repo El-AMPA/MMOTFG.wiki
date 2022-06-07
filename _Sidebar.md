@@ -1,5 +1,4 @@
 ## Primeros pasos
-[Información general][general]  
 [Descarga e instalación][instalacion]  
 ## Crear un juego
 [Recursos del juego y archivos necesarios][recursos]  

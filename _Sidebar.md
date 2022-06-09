@@ -11,11 +11,6 @@
 ## Conexión con servicios externos
 [Conexión con Telegram][telegram]  
 [Conexión con Firebase][firebase]  
-[Alojar un juego en un servidor externo][alojamiento]
-## Modificando la funcionalidad de MMOTFG
-[Sistema de archivos][organizacion]  
-[Compilar y ejecutar MMOTFG][ejecucion]  
-
 
 [general]: https://github.com/El-AMPA/MMOTFG/wiki/%C2%BFQu%C3%A9-es-MMOTFG%3F
 [firebase]: https://github.com/El-AMPA/MMOTFG/wiki/Conexi%C3%B3n-con-la-base-de-datos-de-Firebase
